@@ -70,8 +70,7 @@ Hệ thống hiện tại tập trung mô phỏng động học robot, chưa mô
 
 ## 8. Thông tin tác giả
 
-- Sinh viên: ...
-- MSSV: ...
-- Giảng viên hướng dẫn: ...
+- Sinh viên: Nguyễn Đông Khánh
+- MSSV: 2311513
 - Môn học: Robot công nghiệp.
 - Năm thực hiện: 2026.
